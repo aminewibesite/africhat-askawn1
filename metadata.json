@@ -1,0 +1,6 @@
+{
+  "name": "متجر الزرابي - Premium Rug Shop",
+  "description": "An elegant and modern e-commerce storefront for luxury handmade carpets, traditional Berber rugs, and oriental carpets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
